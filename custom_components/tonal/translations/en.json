@@ -1,0 +1,106 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Tonal",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Tonal",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password",
+      "cannot_connect": "Unable to reach Tonal"
+    },
+    "abort": {
+      "already_configured": "This Tonal account is already configured",
+      "reauth_successful": "Re-authentication successful"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_workout": {
+        "name": "Last workout"
+      },
+      "last_workout_time": {
+        "name": "Last workout time"
+      },
+      "last_workout_volume": {
+        "name": "Last workout volume"
+      },
+      "last_workout_duration": {
+        "name": "Last workout duration"
+      },
+      "last_workout_reps": {
+        "name": "Last workout reps"
+      },
+      "workouts_this_week": {
+        "name": "Workouts this week"
+      },
+      "volume_this_week": {
+        "name": "Volume this week"
+      },
+      "total_workouts": {
+        "name": "Total workouts"
+      },
+      "total_volume": {
+        "name": "Total volume"
+      },
+      "current_streak": {
+        "name": "Current streak"
+      },
+      "max_streak": {
+        "name": "Best streak"
+      },
+      "strength_overall": {
+        "name": "Strength score"
+      },
+      "strength_upper_body": {
+        "name": "Upper body strength"
+      },
+      "strength_lower_body": {
+        "name": "Lower body strength"
+      },
+      "strength_core": {
+        "name": "Core strength"
+      },
+      "strength_family_back": {
+        "name": "Back strength"
+      },
+      "strength_family_biceps": {
+        "name": "Biceps strength"
+      },
+      "strength_family_chest": {
+        "name": "Chest strength"
+      },
+      "strength_family_shoulders": {
+        "name": "Shoulders strength"
+      },
+      "strength_family_triceps": {
+        "name": "Triceps strength"
+      },
+      "strength_family_abs": {
+        "name": "Abs strength"
+      },
+      "strength_family_obliques": {
+        "name": "Obliques strength"
+      },
+      "strength_family_glutes": {
+        "name": "Glutes strength"
+      },
+      "strength_family_hamstrings": {
+        "name": "Hamstrings strength"
+      },
+      "strength_family_quads": {
+        "name": "Quads strength"
+      }
+    }
+  }
+}

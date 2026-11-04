@@ -1,0 +1,14 @@
+{
+  "domain": "tonal",
+  "name": "Tonal",
+  "codeowners": [
+    "@jimternet"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/jimternet/ha-tonal",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0",
+  "issue_tracker": "https://github.com/jimternet/ha-tonal/issues"
+}
