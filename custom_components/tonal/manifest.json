@@ -8,7 +8,7 @@
   "documentation": "https://github.com/jimternet/ha-tonal",
   "integration_type": "service",
   "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/jimternet/ha-tonal/issues",
   "requirements": [],
-  "version": "0.1.0",
-  "issue_tracker": "https://github.com/jimternet/ha-tonal/issues"
+  "version": "0.1.0"
 }
